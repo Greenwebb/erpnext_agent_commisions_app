@@ -1,0 +1,16 @@
+[
+  {
+    "doctype": "Role",
+    "name": "Retail Payroll User",
+    "role_name": "Retail Payroll User",
+    "desk_access": 1,
+    "is_custom": 1
+  },
+  {
+    "doctype": "Role",
+    "name": "Retail Payroll Manager",
+    "role_name": "Retail Payroll Manager",
+    "desk_access": 1,
+    "is_custom": 1
+  }
+]

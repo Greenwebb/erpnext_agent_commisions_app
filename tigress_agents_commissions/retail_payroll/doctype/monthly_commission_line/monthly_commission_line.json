@@ -1,0 +1,247 @@
+{
+ "actions": [],
+ "allow_copy": 0,
+ "allow_import": 0,
+ "allow_rename": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "monthly_transaction_volume",
+  "monthly_performance_vs_target",
+  "kpi_scorecard",
+  "section_break_volumes",
+  "zanaco_volume",
+  "fnb_volume",
+  "other_banks_volume",
+  "column_break_mobile",
+  "airtel_volume",
+  "zoona_volume",
+  "kazang_volume",
+  "other_mobile_volume",
+  "section_break_performance",
+  "target_volume",
+  "column_break_performance",
+  "actual_volume",
+  "performance_percentage",
+  "base_amount",
+  "commission_amount",
+  "section_break_kpi",
+  "kpi_performance_score",
+  "support_allowance",
+  "section_break_computed",
+  "total_bank_volume",
+  "total_mobile_volume",
+  "total_transaction_volume",
+  "column_break_commission",
+  "banks_commission",
+  "mobile_commission",
+  "total_commission",
+  "gross_pay"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "monthly_transaction_volume",
+   "fieldtype": "Link",
+   "label": "Monthly Transaction Volume",
+   "options": "Monthly Transaction Volume",
+   "read_only": 1
+  },
+  {
+   "fieldname": "monthly_performance_vs_target",
+   "fieldtype": "Link",
+   "label": "Monthly Performance vs Target",
+   "options": "Monthly Performance vs Target",
+   "read_only": 1
+  },
+  {
+   "fieldname": "kpi_scorecard",
+   "fieldtype": "Link",
+   "label": "KPI Scorecard",
+   "options": "KPI Scorecard",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_volumes",
+   "fieldtype": "Section Break",
+   "label": "Transaction Volumes"
+  },
+  {
+   "default": "0",
+   "fieldname": "zanaco_volume",
+   "fieldtype": "Currency",
+   "label": "Zanaco Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "fnb_volume",
+   "fieldtype": "Currency",
+   "label": "FNB Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "other_banks_volume",
+   "fieldtype": "Currency",
+   "label": "Other Banks Volume"
+  },
+  {
+   "fieldname": "column_break_mobile",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "airtel_volume",
+   "fieldtype": "Currency",
+   "label": "Airtel Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "zoona_volume",
+   "fieldtype": "Currency",
+   "label": "Zoona Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "kazang_volume",
+   "fieldtype": "Currency",
+   "label": "Kazang Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "other_mobile_volume",
+   "fieldtype": "Currency",
+   "label": "Other Mobile Volume"
+  },
+  {
+   "fieldname": "section_break_performance",
+   "fieldtype": "Section Break",
+   "label": "Performance vs Target"
+  },
+  {
+   "default": "0",
+   "fieldname": "target_volume",
+   "fieldtype": "Currency",
+   "label": "Target Volume"
+  },
+  {
+   "fieldname": "column_break_performance",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "actual_volume",
+   "fieldtype": "Currency",
+   "label": "Actual Volume"
+  },
+  {
+   "fieldname": "performance_percentage",
+   "fieldtype": "Float",
+   "label": "Performance Percentage",
+   "read_only": 1
+  },
+  {
+   "fieldname": "base_amount",
+   "fieldtype": "Currency",
+   "label": "Base Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "commission_amount",
+   "fieldtype": "Currency",
+   "label": "Commission Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_kpi",
+   "fieldtype": "Section Break",
+   "label": "KPI Scorecard"
+  },
+  {
+   "fieldname": "kpi_performance_score",
+   "fieldtype": "Float",
+   "label": "KPI Performance Score",
+   "description": "Use 0-1 or percent (e.g., 0.92 or 92)."
+  },
+  {
+   "fieldname": "support_allowance",
+   "fieldtype": "Currency",
+   "label": "Support Allowance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_computed",
+   "fieldtype": "Section Break",
+   "label": "Computed"
+  },
+  {
+   "fieldname": "total_bank_volume",
+   "fieldtype": "Currency",
+   "label": "Total Bank Volume",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_mobile_volume",
+   "fieldtype": "Currency",
+   "label": "Total Mobile Volume",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_transaction_volume",
+   "fieldtype": "Currency",
+   "label": "Total Transaction Volume",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_commission",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "banks_commission",
+   "fieldtype": "Currency",
+   "label": "Banks Commission",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_commission",
+   "fieldtype": "Currency",
+   "label": "Mobile Commission",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_commission",
+   "fieldtype": "Currency",
+   "label": "Total Commission",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gross_pay",
+   "fieldtype": "Currency",
+   "label": "Gross Pay",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "module": "Retail Payroll",
+ "name": "Monthly Commission Line",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

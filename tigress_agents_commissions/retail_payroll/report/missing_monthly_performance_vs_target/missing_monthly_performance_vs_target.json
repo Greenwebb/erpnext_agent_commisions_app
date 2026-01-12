@@ -1,0 +1,33 @@
+{
+ "add_total_row": 0,
+ "creation": "2025-01-01 00:00:00.000000",
+ "disable_prepared_report": 1,
+ "docstatus": 0,
+ "doctype": "Report",
+ "is_standard": "Yes",
+ "modified": "2025-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Retail Payroll",
+ "name": "Missing Monthly Performance vs Target",
+ "owner": "Administrator",
+ "ref_doctype": "Monthly Performance vs Target",
+ "report_name": "Missing Monthly Performance vs Target",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Retail Payroll User"
+  },
+  {
+   "role": "Retail Payroll Manager"
+  },
+  {
+   "role": "Payroll Manager"
+  },
+  {
+   "role": "HR Manager"
+  },
+  {
+   "role": "Finance Manager"
+  }
+ ]
+}

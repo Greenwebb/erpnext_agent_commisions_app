@@ -1,0 +1,6 @@
+include README.md
+include license.txt
+recursive-include tigress_agents_commissions *.json
+recursive-include tigress_agents_commissions *.md
+recursive-include tigress_agents_commissions/public *
+recursive-include tigress_agents_commissions/templates *

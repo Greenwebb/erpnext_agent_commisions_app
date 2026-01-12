@@ -1,0 +1,135 @@
+{
+ "actions": [],
+ "allow_copy": 0,
+ "allow_import": 0,
+ "allow_rename": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "agent_type_name",
+  "agent_type_code",
+  "is_active",
+  "default_salary_structure",
+  "payroll_frequency",
+  "commission_type",
+  "formula_reference",
+  "source_doctype",
+  "gross_earning_component",
+  "minimum_gross_enabled",
+  "minimum_gross_amount",
+  "auto_fill_method",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "agent_type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Agent Type Name",
+   "reqd": 1,
+   "width": "150px"
+  },
+  {
+   "fieldname": "agent_type_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Agent Type Code",
+   "reqd": 1,
+   "unique": 1,
+   "width": "100px"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Active",
+   "width": "80px"
+  },
+  {
+   "fieldname": "default_salary_structure",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Default Salary Structure",
+   "options": "Salary Structure",
+   "reqd": 1,
+   "width": "200px"
+  },
+  {
+   "default": "Monthly",
+   "fieldname": "payroll_frequency",
+   "fieldtype": "Select",
+   "label": "Payroll Frequency",
+   "options": "Monthly\nWeekly\nBi-weekly",
+   "reqd": 1,
+   "width": "120px"
+  },
+  {
+   "fieldname": "commission_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Commission Type",
+   "options": "FIXED_SALARY\nRETAIL_TRANSACTION_COMMISSION\nSUPER_AGENT_PERFORMANCE_COMMISSION\nSUPER_AGENT_PLUS_COMMISSION\nSUPPORT_AGENT_KPI_ALLOWANCE",
+   "reqd": 1,
+   "width": "220px"
+  },
+  {
+   "fieldname": "formula_reference",
+   "fieldtype": "Text Editor",
+   "label": "Formula Reference",
+   "read_only": 1,
+   "width": "100%"
+  },
+  {
+   "fieldname": "source_doctype",
+   "fieldtype": "Link",
+   "label": "Source DocType",
+   "options": "DocType",
+   "width": "200px"
+  },
+  {
+   "fieldname": "gross_earning_component",
+   "fieldtype": "Link",
+   "label": "Gross Earning Component",
+   "options": "Salary Component",
+   "reqd": 1,
+   "width": "200px"
+  },
+  {
+   "fieldname": "minimum_gross_enabled",
+   "fieldtype": "Check",
+   "label": "Minimum Gross Enabled",
+   "width": "120px"
+  },
+  {
+   "fieldname": "minimum_gross_amount",
+   "fieldtype": "Currency",
+   "label": "Minimum Gross Amount",
+   "width": "120px"
+  },
+  {
+   "default": "Inject on Payslip Creation",
+   "fieldname": "auto_fill_method",
+   "fieldtype": "Select",
+   "label": "Auto-Fill Method",
+   "options": "Inject on Payslip Creation\nCalculate on Payslip Submit",
+   "reqd": 1,
+   "width": "220px"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text Editor",
+   "label": "Notes",
+   "width": "100%"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "module": "Retail Payroll",
+ "name": "Agent Type Row",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

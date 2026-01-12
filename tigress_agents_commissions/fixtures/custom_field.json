@@ -1,0 +1,44 @@
+[
+  {
+    "doctype": "Custom Field",
+    "name": "Salary Slip-retail_monthly_transaction_volume",
+    "dt": "Salary Slip",
+    "fieldname": "retail_monthly_transaction_volume",
+    "label": "Monthly Transaction Volume",
+    "fieldtype": "Link",
+    "options": "Monthly Transaction Volume",
+    "read_only": 1,
+    "insert_after": "employee_name",
+    "allow_on_submit": 1,
+    "no_copy": 1,
+    "module": "Retail Payroll"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Salary Slip-super_monthly_performance_vs_target",
+    "dt": "Salary Slip",
+    "fieldname": "super_monthly_performance_vs_target",
+    "label": "Monthly Performance vs Target",
+    "fieldtype": "Link",
+    "options": "Monthly Performance vs Target",
+    "read_only": 1,
+    "insert_after": "retail_monthly_transaction_volume",
+    "allow_on_submit": 1,
+    "no_copy": 1,
+    "module": "Retail Payroll"
+  },
+  {
+    "doctype": "Custom Field",
+    "name": "Salary Slip-support_kpi_scorecard",
+    "dt": "Salary Slip",
+    "fieldname": "support_kpi_scorecard",
+    "label": "KPI Scorecard",
+    "fieldtype": "Link",
+    "options": "KPI Scorecard",
+    "read_only": 1,
+    "insert_after": "super_monthly_performance_vs_target",
+    "allow_on_submit": 1,
+    "no_copy": 1,
+    "module": "Retail Payroll"
+  }
+]

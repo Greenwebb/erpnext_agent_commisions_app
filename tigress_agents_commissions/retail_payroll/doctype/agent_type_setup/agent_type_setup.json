@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_copy": 0,
+ "allow_import": 0,
+ "allow_rename": 0,
+ "creation": "2025-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_agent_types",
+  "agent_types",
+  "section_break_mapping",
+  "source_field_mapping"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_agent_types",
+   "fieldtype": "Section Break",
+   "label": "Agent Types"
+  },
+  {
+   "fieldname": "agent_types",
+   "fieldtype": "Table",
+   "label": "Agent Types",
+   "options": "Agent Type Row",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_mapping",
+   "fieldtype": "Section Break",
+   "label": "Source Field Mapping"
+  },
+  {
+   "fieldname": "source_field_mapping",
+   "fieldtype": "Table",
+   "label": "Source Field Mapping",
+   "options": "Source Field Mapping"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "module": "Retail Payroll",
+ "name": "Agent Type Setup",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Retail Payroll User",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Retail Payroll Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Payroll Manager",
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Finance Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

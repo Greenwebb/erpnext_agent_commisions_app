@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "allow_copy": 0,
+ "allow_import": 1,
+ "allow_rename": 0,
+ "creation": "2025-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "target_volume",
+  "actual_volume",
+  "performance_percentage",
+  "base_tier",
+  "base_amount",
+  "commission",
+  "minimum_gross_applied",
+  "gross_pay",
+  "grace_period_counter",
+  "grace_period_status",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "target_volume",
+   "fieldtype": "Currency",
+   "label": "Target Volume",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "actual_volume",
+   "fieldtype": "Currency",
+   "label": "Actual Volume",
+   "reqd": 1
+  },
+  {
+   "fieldname": "performance_percentage",
+   "fieldtype": "Percent",
+   "label": "Performance Percentage",
+   "read_only": 1
+  },
+  {
+   "fieldname": "base_tier",
+   "fieldtype": "Select",
+   "label": "Base Tier",
+   "options": "Tier 1\nTier 2\nTier 3",
+   "read_only": 1
+  },
+  {
+   "fieldname": "base_amount",
+   "fieldtype": "Currency",
+   "label": "Base Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "commission",
+   "fieldtype": "Currency",
+   "label": "Commission",
+   "read_only": 1
+  },
+  {
+   "fieldname": "minimum_gross_applied",
+   "fieldtype": "Check",
+   "label": "Minimum Gross Applied",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gross_pay",
+   "fieldtype": "Currency",
+   "label": "Gross Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "grace_period_counter",
+   "fieldtype": "Int",
+   "label": "Grace Period Counter",
+   "read_only": 1
+  },
+  {
+   "fieldname": "grace_period_status",
+   "fieldtype": "Select",
+   "label": "Grace Period Status",
+   "options": "Active\nExpired\nReset",
+   "read_only": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "module": "Retail Payroll",
+ "name": "Monthly Performance Data",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

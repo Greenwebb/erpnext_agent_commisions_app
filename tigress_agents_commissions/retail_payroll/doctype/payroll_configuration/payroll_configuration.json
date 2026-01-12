@@ -1,0 +1,233 @@
+{
+ "actions": [],
+ "allow_copy": 0,
+ "allow_import": 0,
+ "allow_rename": 0,
+ "creation": "2025-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+  "field_order": [
+  "section_break_commission",
+  "retail_banks_commission_rate",
+  "retail_mobile_commission_rate",
+  "retail_agent_minimum_gross",
+  "section_break_super_agent",
+  "super_agent_minimum_gross",
+  "super_agent_performance_threshold",
+  "super_agent_base_tier_1_min",
+  "super_agent_base_tier_1_max",
+  "super_agent_base_tier_1_amount",
+  "super_agent_base_tier_2_min",
+  "super_agent_base_tier_2_max",
+  "super_agent_base_tier_2_amount",
+  "super_agent_base_tier_3_min",
+  "super_agent_base_tier_3_amount",
+  "super_agent_grace_period_months",
+  "section_break_super_agent_plus",
+  "super_agent_plus_base_amount",
+  "super_agent_plus_min_performance",
+  "super_agent_plus_max_performance",
+  "section_break_support_agent",
+  "support_agent_performance_threshold",
+  "support_agent_allowance_high",
+  "support_agent_allowance_low"
+],
+  "fields": [
+  {
+   "fieldname": "section_break_commission",
+   "fieldtype": "Section Break",
+   "label": "Commission Settings"
+  },
+  {
+   "default": "0.25",
+   "fieldname": "retail_banks_commission_rate",
+   "fieldtype": "Float",
+   "label": "Retail Banks Commission Rate"
+  },
+  {
+   "default": "0.20",
+   "fieldname": "retail_mobile_commission_rate",
+   "fieldtype": "Float",
+   "label": "Retail Mobile Commission Rate"
+  },
+  {
+   "default": "500",
+   "fieldname": "retail_agent_minimum_gross",
+   "fieldtype": "Currency",
+   "label": "Retail Agent Minimum Gross"
+  },
+  {
+   "fieldname": "section_break_super_agent",
+   "fieldtype": "Section Break",
+   "label": "Super Agent Settings"
+  },
+  {
+   "default": "500",
+   "fieldname": "super_agent_minimum_gross",
+   "fieldtype": "Currency",
+   "label": "Super Agent Minimum Gross"
+  },
+  {
+   "default": "0.85",
+   "fieldname": "super_agent_performance_threshold",
+   "fieldtype": "Float",
+   "label": "Super Agent Performance Threshold"
+  },
+  {
+   "default": "0",
+   "fieldname": "super_agent_base_tier_1_min",
+   "fieldtype": "Currency",
+   "label": "Super Agent Base Tier 1 Min"
+  },
+  {
+   "default": "10000000",
+   "fieldname": "super_agent_base_tier_1_max",
+   "fieldtype": "Currency",
+   "label": "Super Agent Base Tier 1 Max"
+  },
+  {
+   "default": "2000",
+   "fieldname": "super_agent_base_tier_1_amount",
+   "fieldtype": "Currency",
+   "label": "Super Agent Base Tier 1 Amount"
+  },
+  {
+   "default": "10000000",
+   "fieldname": "super_agent_base_tier_2_min",
+   "fieldtype": "Currency",
+   "label": "Super Agent Base Tier 2 Min"
+  },
+  {
+   "default": "15000000",
+   "fieldname": "super_agent_base_tier_2_max",
+   "fieldtype": "Currency",
+   "label": "Super Agent Base Tier 2 Max"
+  },
+  {
+   "default": "2500",
+   "fieldname": "super_agent_base_tier_2_amount",
+   "fieldtype": "Currency",
+   "label": "Super Agent Base Tier 2 Amount"
+  },
+  {
+   "default": "15000000",
+   "fieldname": "super_agent_base_tier_3_min",
+   "fieldtype": "Currency",
+   "label": "Super Agent Base Tier 3 Min"
+  },
+  {
+   "default": "3000",
+   "fieldname": "super_agent_base_tier_3_amount",
+   "fieldtype": "Currency",
+   "label": "Super Agent Base Tier 3 Amount"
+  },
+  {
+   "default": "3",
+   "fieldname": "super_agent_grace_period_months",
+   "fieldtype": "Int",
+   "label": "Super Agent Grace Period (Months)"
+  },
+  {
+   "fieldname": "section_break_super_agent_plus",
+   "fieldtype": "Section Break",
+   "label": "Super Agent Plus Settings"
+  },
+  {
+   "default": "2500",
+   "fieldname": "super_agent_plus_base_amount",
+   "fieldtype": "Currency",
+   "label": "Super Agent Plus Base Amount"
+  },
+  {
+   "default": "0.6",
+   "fieldname": "super_agent_plus_min_performance",
+   "fieldtype": "Float",
+   "label": "Super Agent Plus Minimum Performance"
+  },
+  {
+   "default": "1.1",
+   "fieldname": "super_agent_plus_max_performance",
+   "fieldtype": "Float",
+   "label": "Super Agent Plus Maximum Performance"
+  },
+  {
+   "fieldname": "section_break_support_agent",
+   "fieldtype": "Section Break",
+   "label": "Support Agent Settings"
+  },
+  {
+   "default": "0.85",
+   "fieldname": "support_agent_performance_threshold",
+   "fieldtype": "Float",
+   "label": "Support Agent Performance Threshold"
+  },
+  {
+   "default": "1500",
+   "fieldname": "support_agent_allowance_high",
+   "fieldtype": "Currency",
+   "label": "Support Agent Allowance High"
+  },
+  {
+   "default": "1000",
+   "fieldname": "support_agent_allowance_low",
+   "fieldtype": "Currency",
+   "label": "Support Agent Allowance Low"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "module": "Retail Payroll",
+ "name": "Payroll Configuration",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Retail Payroll User",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Retail Payroll Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Payroll Manager",
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Finance Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

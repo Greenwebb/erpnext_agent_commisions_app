@@ -1,0 +1,166 @@
+{
+ "actions": [],
+ "allow_copy": 0,
+ "allow_import": 1,
+ "allow_rename": 0,
+ "creation": "2025-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "field_visits_target",
+  "field_visits_actual",
+  "field_visits_percentage",
+  "query_resolution_target",
+  "query_resolution_actual",
+  "agent_satisfaction_target",
+  "agent_satisfaction_actual",
+  "agent_satisfaction_percentage",
+  "compliance_target",
+  "compliance_actual",
+  "overall_kpi_score",
+  "performance_threshold",
+  "threshold_met",
+  "support_allowance",
+  "fixed_basic_salary",
+  "gross_pay",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "default": "20",
+   "fieldname": "field_visits_target",
+   "fieldtype": "Int",
+   "label": "Field Visits Target",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "field_visits_actual",
+   "fieldtype": "Int",
+   "label": "Field Visits Actual",
+   "reqd": 1
+  },
+  {
+   "fieldname": "field_visits_percentage",
+   "fieldtype": "Percent",
+   "label": "Field Visits Percentage",
+   "read_only": 1
+  },
+  {
+   "default": "95",
+   "fieldname": "query_resolution_target",
+   "fieldtype": "Percent",
+   "label": "Query Resolution Target",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "query_resolution_actual",
+   "fieldtype": "Percent",
+   "label": "Query Resolution Actual",
+   "reqd": 1
+  },
+  {
+   "default": "4.5",
+   "fieldname": "agent_satisfaction_target",
+   "fieldtype": "Float",
+   "label": "Agent Satisfaction Target",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "agent_satisfaction_actual",
+   "fieldtype": "Float",
+   "label": "Agent Satisfaction Actual",
+   "reqd": 1
+  },
+  {
+   "fieldname": "agent_satisfaction_percentage",
+   "fieldtype": "Percent",
+   "label": "Agent Satisfaction Percentage",
+   "read_only": 1
+  },
+  {
+   "default": "100",
+   "fieldname": "compliance_target",
+   "fieldtype": "Percent",
+   "label": "Compliance Target",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "compliance_actual",
+   "fieldtype": "Percent",
+   "label": "Compliance Actual",
+   "reqd": 1
+  },
+  {
+   "fieldname": "overall_kpi_score",
+   "fieldtype": "Percent",
+   "label": "Overall KPI Score",
+   "read_only": 1
+  },
+  {
+   "fieldname": "performance_threshold",
+   "fieldtype": "Percent",
+   "label": "Performance Threshold",
+   "read_only": 1
+  },
+  {
+   "fieldname": "threshold_met",
+   "fieldtype": "Check",
+   "label": "Threshold Met",
+   "read_only": 1
+  },
+  {
+   "fieldname": "support_allowance",
+   "fieldtype": "Currency",
+   "label": "Support Allowance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fixed_basic_salary",
+   "fieldtype": "Currency",
+   "label": "Fixed Basic Salary",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gross_pay",
+   "fieldtype": "Currency",
+   "label": "Gross Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "module": "Retail Payroll",
+ "name": "Monthly KPI Score",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

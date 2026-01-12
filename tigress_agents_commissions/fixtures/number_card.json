@@ -1,0 +1,26 @@
+[
+  {
+    "doctype": "Number Card",
+    "name": "Submitted Monthly Volumes",
+    "label": "Submitted Monthly Volumes",
+    "module": "Retail Payroll",
+    "type": "Document Type",
+    "document_type": "Monthly Transaction Volume",
+    "function": "Count",
+    "filters_json": "{\"docstatus\": 1}",
+    "is_standard": 1,
+    "is_public": 1
+  },
+  {
+    "doctype": "Number Card",
+    "name": "Draft Monthly Volumes",
+    "label": "Draft Monthly Volumes",
+    "module": "Retail Payroll",
+    "type": "Document Type",
+    "document_type": "Monthly Transaction Volume",
+    "function": "Count",
+    "filters_json": "{\"docstatus\": 0}",
+    "is_standard": 1,
+    "is_public": 1
+  }
+]

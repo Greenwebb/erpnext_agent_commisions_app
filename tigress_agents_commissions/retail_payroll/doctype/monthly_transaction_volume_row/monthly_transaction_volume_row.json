@@ -1,0 +1,144 @@
+{
+ "actions": [],
+ "allow_copy": 0,
+ "allow_import": 1,
+ "allow_rename": 0,
+ "creation": "2025-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "zanaco_volume",
+  "fnb_volume",
+  "other_banks_volume",
+  "banks_total",
+  "airtel_volume",
+  "zoona_volume",
+  "kazang_volume",
+  "other_mobile_volume",
+  "mobile_total",
+  "banks_commission",
+  "mobile_commission",
+  "total_commission",
+  "minimum_gross_applied",
+  "gross_pay",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "zanaco_volume",
+   "fieldtype": "Currency",
+   "label": "Zanaco Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "fnb_volume",
+   "fieldtype": "Currency",
+   "label": "FNB Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "other_banks_volume",
+   "fieldtype": "Currency",
+   "label": "Other Banks Volume"
+  },
+  {
+   "fieldname": "banks_total",
+   "fieldtype": "Currency",
+   "label": "Banks Total",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "airtel_volume",
+   "fieldtype": "Currency",
+   "label": "Airtel Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "zoona_volume",
+   "fieldtype": "Currency",
+   "label": "Zoona Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "kazang_volume",
+   "fieldtype": "Currency",
+   "label": "Kazang Volume"
+  },
+  {
+   "default": "0",
+   "fieldname": "other_mobile_volume",
+   "fieldtype": "Currency",
+   "label": "Other Mobile Volume"
+  },
+  {
+   "fieldname": "mobile_total",
+   "fieldtype": "Currency",
+   "label": "Mobile Total",
+   "read_only": 1
+  },
+  {
+   "fieldname": "banks_commission",
+   "fieldtype": "Currency",
+   "label": "Banks Commission",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_commission",
+   "fieldtype": "Currency",
+   "label": "Mobile Commission",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_commission",
+   "fieldtype": "Currency",
+   "label": "Total Commission",
+   "read_only": 1
+  },
+  {
+   "fieldname": "minimum_gross_applied",
+   "fieldtype": "Check",
+   "label": "Minimum Gross Applied",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gross_pay",
+   "fieldtype": "Currency",
+   "label": "Gross Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "module": "Retail Payroll",
+ "name": "Monthly Transaction Volume Row",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

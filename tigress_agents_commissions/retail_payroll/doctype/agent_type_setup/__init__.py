@@ -1,0 +1,1 @@
+"""Agent Type Setup DocType."""
